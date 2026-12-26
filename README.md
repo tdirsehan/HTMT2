@@ -4,7 +4,9 @@ Taskin Dirsehan · Jason Berger · Florian Schuberth
 
 [Download the ready-to-run jamovi example](https://github.com/tdirsehan/HTMT2/raw/refs/heads/main/examples/HTMT2-example.omv) · [Download HTMT2 0.1.0 for macOS · Apple Silicon](https://github.com/tdirsehan/HTMT2/releases/download/v0.1.0/HTMT2_0.1.0_macos-arm64.jmo)
 
-This development build was tested with jamovi 2.7.41 for Apple Silicon and its bundled R 4.5.0. Sign in to GitHub with access to this private repository. The installer contains the analysis and simulated data. The six [research files](references/) are stored separately.
+This development build was tested with jamovi 2.7.41 for Apple Silicon and its bundled R 4.5.0. The installer contains the analysis and simulated data. The six [research files](references/) are stored separately.
+
+[Review the R source code](R/) · [Download the full repository as a ZIP](https://github.com/tdirsehan/HTMT2/archive/refs/heads/main.zip)
 
 ## Installation
 
