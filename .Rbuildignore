@@ -7,4 +7,5 @@
 ^.*\.jmo$
 ^README\.md$
 ^CITATION\.cff$
-^tests/reference-comparison\.R$
+^examples$
+^VALIDATION\.md$

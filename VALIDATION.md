@@ -13,6 +13,12 @@ The development build uses jamovi 2.7.41 for macOS arm64, R 4.5.0, jmvcore 2.7.3
 | Jamovi archive | The packaged R implementation reproduces both sets of estimates in the README. It also passes tests for empty selections, missing values, duplicated items, constant indicators, numeric ordinal conversion and negative correlations. |
 | R CMD check without PDF manual or vignettes | Status OK. |
 
+## Installation and saved example
+
+The GitHub release was downloaded and its SHA-256 digest was compared to the tested file. The archive contents matched the local installation on macOS. The integration tests passed when loading HTMT2 from the installed user module directory.
+
+The [saved jamovi analysis](examples/HTMT2-example.omv) was created using the installed module, jmvcore and jmvReadWrite. In a round-trip test, all six variables and 1,000 rows were read back. The saved options were used to rerun the analysis with identical HTMT2, HTMT and confidence limits within 10⁻¹⁰. The procedure is in [tools/analysis-example.R](tools/analysis-example.R).
+
 ## Calculation details
 
 For two item sets A and B, let a and b be the arithmetic means of the unique within-set moments and c the mean across sets. Then h = c / √(ab). The gradient with respect to (a, b, c) is (−h/(2a), −h/(2b), 1/√(ab)). Each average weights its contributing moments equally.

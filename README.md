@@ -2,7 +2,7 @@
 
 Taskin Dirsehan · Jason Berger · Florian Schuberth
 
-[Download HTMT2 0.1.0 for macOS · Apple Silicon](https://github.com/tdirsehan/HTMT2/releases/download/v0.1.0/HTMT2_0.1.0_macos-arm64.jmo)
+[Download the ready-to-run jamovi example](https://github.com/tdirsehan/HTMT2/raw/refs/heads/main/examples/HTMT2-example.omv) · [Download HTMT2 0.1.0 for macOS · Apple Silicon](https://github.com/tdirsehan/HTMT2/releases/download/v0.1.0/HTMT2_0.1.0_macos-arm64.jmo)
 
 This development build was tested with jamovi 2.7.41 for Apple Silicon and its bundled R 4.5.0. Sign in to GitHub with access to this private repository. The installer contains the analysis and simulated data. The six [research files](references/) are stored separately.
 
@@ -16,7 +16,9 @@ This build is specific to the tested Mac setup. For another operating system, ar
 
 ## Try the included example
 
-Open the data library and select HTMT2 → HTMT2 example, or open the [simulated CSV](data/HTMT2-example.csv). Use the first three variables (x11, x12, x13) for eta1 and the last three (x21, x22, x23) for eta2. There are 1,000 simulated observations. The model has a latent correlation of 0.70.
+If the module is already installed, open [HTMT2-example.omv](https://github.com/tdirsehan/HTMT2/raw/refs/heads/main/examples/HTMT2-example.omv) in jamovi. It contains the data, both indicator assignments, the analysis settings and results. Double-click the output to change the analysis.
+
+To reproduce the example from scratch, open the data library and select HTMT2 → HTMT2 example, or open the [simulated CSV](data/HTMT2-example.csv). Use the first three variables (x11, x12, x13) for eta1 and the last three (x21, x22, x23) for eta2. There are 1,000 simulated observations. The model has a latent correlation of 0.70.
 
 | HTMT input | HTMT2 | HTMT | SE of HTMT | Two-sided CI for HTMT |
 | --- | ---: | ---: | ---: | --- |
