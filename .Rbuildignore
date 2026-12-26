@@ -1,0 +1,10 @@
+^references$
+^\.git.*$
+^build$
+^dist$
+^temp$
+^tools$
+^.*\.jmo$
+^README\.md$
+^CITATION\.cff$
+^tests/reference-comparison\.R$

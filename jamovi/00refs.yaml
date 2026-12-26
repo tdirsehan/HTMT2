@@ -1,0 +1,17 @@
+---
+refs:
+  henseler2015:
+    type: article
+    author: Henseler, J., Ringle, C. M., & Sarstedt, M.
+    year: 2015
+    title: A new criterion for assessing discriminant validity in variance-based structural equation modeling
+    publisher: Journal of the Academy of Marketing Science, 43(1), 115–135
+    url: https://doi.org/10.1007/s11747-014-0403-8
+  roemer2021:
+    type: article
+    author: Roemer, E., Schuberth, F., & Henseler, J.
+    year: 2021
+    title: HTMT2 – an improved criterion for assessing discriminant validity in structural equation modeling
+    publisher: Industrial Management & Data Systems, 121(12), 2637–2650
+    url: https://doi.org/10.1108/IMDS-02-2021-0082
+...

@@ -1,0 +1,82 @@
+---
+name: htmt2
+title: Discriminant Validity (HTMT2)
+menuGroup: Factor
+menuSubgroup: Validity
+menuTitle: Discriminant Validity (HTMT2)
+weightsSupport: none
+jas: '1.2'
+version: '0.1.0'
+description:
+  main: >
+    Estimates HTMT2 for reflective constructs. Compares it with signed HTMT
+    and provides two-sided asymptotic confidence intervals for HTMT.
+options:
+  - name: data
+    type: Data
+
+  - name: constructs
+    title: Reflective constructs
+    type: Array
+    default:
+      - label: Construct 1
+        vars: []
+      - label: Construct 2
+        vars: []
+    template:
+      type: Group
+      elements:
+        - name: label
+          type: String
+        - name: vars
+          type: Variables
+          suggested: [continuous, ordinal]
+          permitted: [numeric]
+
+  - name: threshold
+    title: HTMT2 reference value
+    type: List
+    options:
+      - name: cutoff85
+        title: '0.85'
+      - name: cutoff90
+        title: '0.90'
+    default: cutoff90
+
+  - name: missing
+    title: Complete observations
+    type: List
+    options:
+      - name: listwise
+        title: Across all selected indicators
+      - name: byPair
+        title: Within each construct pair
+    default: listwise
+
+  - name: signed
+    title: Allow uniformly negative between-construct correlations
+    type: Bool
+    default: false
+
+  - name: showHTMT
+    title: Report HTMT and its confidence interval
+    type: Bool
+    default: true
+
+  - name: basis
+    title: HTMT input
+    type: List
+    options:
+      - name: cor
+        title: Pearson correlations
+      - name: cov
+        title: Sample covariances
+    default: cor
+
+  - name: level
+    title: Confidence level (%)
+    type: Number
+    min: 50
+    max: 99.99
+    default: 95
+...

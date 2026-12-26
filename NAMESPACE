@@ -1,0 +1,4 @@
+export(htmt2)
+export(assess_htmt)
+export(htmt2_example)
+importFrom(R6,R6Class)

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this software and the methodological sources relevant to the estimates you report."
+title: "HTMT2 for jamovi"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Dirsehan
+    given-names: Taskin
+  - family-names: Berger
+    given-names: Jason
+  - family-names: Schuberth
+    given-names: Florian
+repository-code: "https://github.com/tdirsehan/HTMT2"

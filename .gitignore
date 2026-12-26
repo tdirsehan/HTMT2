@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+build/
+temp/
+dist/
+*.jmo
+*.Rcheck/
+*.tar.gz
+R/00jmv.R
+R/*.h.R

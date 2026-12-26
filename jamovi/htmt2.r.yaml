@@ -1,0 +1,51 @@
+---
+name: htmt2
+title: Discriminant Validity (HTMT2)
+jrs: '1.1'
+items:
+  - name: guide
+    title: Getting started
+    type: Html
+  - name: matrix
+    title: HTMT2
+    type: Table
+    refs: [roemer2021]
+    clearWith: [constructs, missing, signed]
+    columns:
+      - {name: construct, title: Construct, type: text}
+
+  - name: screening
+    title: HTMT2 by construct pair
+    type: Table
+    refs: [roemer2021]
+    clearWith: [constructs, missing, signed, threshold]
+    columns:
+      - {name: first, title: Construct A, type: text}
+      - {name: second, title: Construct B, type: text}
+      - {name: n, title: N, type: integer}
+      - {name: htmt2, title: HTMT2, type: number, format: zto}
+      - {name: check, title: '|HTMT2| vs. reference', type: text}
+
+  - name: inference
+    title: HTMT and asymptotic confidence intervals
+    type: Table
+    refs: [henseler2015]
+    visible: (showHTMT)
+    clearWith: [constructs, missing, basis, level, showHTMT]
+    columns:
+      - {name: first, title: Construct A, type: text}
+      - {name: second, title: Construct B, type: text}
+      - {name: n, title: N, type: integer}
+      - {name: htmt, title: HTMT, type: number, format: zto}
+      - {name: se, title: SE, type: number, format: zto}
+      - {name: lower, title: Lower, type: number, format: zto}
+      - {name: upper, title: Upper, type: number, format: zto}
+  - name: diagnostics
+    title: Data checks
+    type: Table
+    clearWith: [constructs, missing, signed, basis, showHTMT]
+    columns:
+      - {name: first, title: Construct A, type: text}
+      - {name: second, title: Construct B, type: text}
+      - {name: reason, title: Check, type: text}
+...

@@ -1,0 +1,33 @@
+---
+name: HTMT2
+title: HTMT2
+version: 0.1.0
+jms: '1.0'
+minApp: 2.7.0
+authors:
+  - Taskin Dirsehan
+  - Jason Berger
+  - Florian Schuberth
+description: >
+  Assess discriminant validity with HTMT2 and signed HTMT. Two-sided
+  delta-method confidence intervals are provided for HTMT.
+analyses:
+  - title: Discriminant Validity (HTMT2)
+    name: htmt2
+    ns: HTMT2
+    menuGroup: Factor
+    menuSubgroup: Validity
+    menuTitle: Discriminant Validity (HTMT2)
+    category: analyses
+    description: >
+      Estimates HTMT2 for reflective constructs. Compares it with signed HTMT
+      and provides two-sided asymptotic confidence intervals for HTMT.
+datasets:
+  - name: HTMT2 example
+    path: HTMT2-example.csv
+    description: >
+      Simulated data for two reflective constructs (N = 1,000). Assign x11, x12,
+      x13 to eta1 and x21, x22, x23 to eta2. The expected HTMT2 is 0.700.
+usesNative: true
+
+...

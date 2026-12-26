@@ -1,0 +1,19 @@
+Package: HTMT2
+Type: Package
+Title: HTMT2 and Asymptotic Inference for HTMT
+Version: 0.1.0
+Authors@R: c(
+    person("Taskin", "Dirsehan", role = c("aut", "cre"),
+           email = "taskindirsehan@gmail.com"),
+    person("Jason", "Berger", role = "aut"),
+    person("Florian", "Schuberth", role = "aut"))
+Author: Taskin Dirsehan [aut, cre], Jason Berger [aut], Florian Schuberth [aut]
+Maintainer: Taskin Dirsehan <taskindirsehan@gmail.com>
+Description: Assesses discriminant validity in reflective measurement models
+    with HTMT2 and the signed heterotrait-monotrait ratio. Two-sided
+    asymptotic confidence intervals are available for correlation-based
+    or covariance-based HTMT. Includes a simulated teaching dataset.
+License: GPL (>= 2)
+Encoding: UTF-8
+URL: https://github.com/tdirsehan/HTMT2
+Imports: jmvcore (>= 2.4.0), R6, stats, utils

@@ -1,0 +1,64 @@
+---
+name: htmt2
+title: Discriminant Validity (HTMT2)
+jus: '3.0'
+compilerMode: tame
+children:
+  - type: VariableSupplier
+    name: variablesupplier
+    persistentItems: true
+    suggested: [continuous, ordinal]
+    permitted: [numeric]
+    stretchFactor: 1
+    children:
+      - type: TargetLayoutBox
+        label: Reflective constructs
+        children:
+          - type: ListBox
+            name: constructs
+            height: large
+            addButton: Add construct
+            events:
+              listItemAdded: './htmt2.events::onConstructAdded'
+            template:
+              type: LayoutBox
+              margin: normal
+              children:
+                - type: TextBox
+                  valueKey: [label]
+                  borderless: true
+                  name: blockName
+                  stretchFactor: 1
+                  margin: normal
+                - type: VariablesListBox
+                  valueFilter: unique
+                  valueKey: [vars]
+                  name: blockList
+                  isTarget: true
+                  height: auto
+                  ghostText: Drop at least two indicators here
+  - type: CollapseBox
+    label: HTMT2 and missing data
+    collapsed: false
+    children:
+      - type: ComboBox
+        name: threshold
+      - type: ComboBox
+        name: missing
+      - type: CheckBox
+        name: signed
+  - type: CollapseBox
+    label: HTMT comparison
+    collapsed: false
+    children:
+      - type: CheckBox
+        name: showHTMT
+        children:
+          - type: ComboBox
+            name: basis
+            enable: (showHTMT)
+          - type: TextBox
+            name: level
+            format: number
+            enable: (showHTMT)
+...
